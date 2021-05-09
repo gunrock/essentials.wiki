@@ -1,3 +1,9 @@
+## Essentials
+...
+
+## Getting Started
+...
+
 ## Developers
 - Programming Model
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
@@ -30,3 +36,7 @@
 
 ### Random, fun things
 - Writing sparse-matrix dense-vector multiplication using graphs
+
+## Publications
+
+## Presentations
