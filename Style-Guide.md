@@ -54,3 +54,30 @@ DO NOT USE:
         "*.cuh": "cpp"
 },
 ```
+
+# Doxygen
+Preferred doxygen commenting methods are `/** ... */` for code blocks, `///` for in-line commenting and `@` as keyword identifier (see [Documenting the code](https://www.doxygen.nl/manual/docblocks.html) for more details).
+```cpp
+/**
+ * @brief Load balancing techniques options (for now, solely for advance).
+ *
+ * @par Overview
+ * The following enum defines load-balancing techniques supported (or to be
+ * supported) within gunrock. Right now these techniques are only valid for
+ * advance, but we envision future operators can also benefit from them. This
+ * enum can be passed into advance template parameter list to select the
+ * respective underlying load-balanced advance kernel to use. The following
+ * table attempts to summarize these techniques:
+ *  https://gist.github.com/neoblizz/fc4a3da5f4fc51f2f2a90753b5c49762
+ *
+ * @todo somehow make that gist part of the in-code comments.
+ */
+enum load_balance_t {
+  thread_mapped,  /// 1 element per thread
+  warp_mapped,    /// Equal # of elements per warp
+  block_mapped,   /// Equal # of elements per block
+  bucketing,      /// Davidson et al. (SSSP)
+  merge_path,     /// Merrill & Garland (SpMV)
+  work_stealing,  /// <cite>
+};
+```
