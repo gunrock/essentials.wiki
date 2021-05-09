@@ -16,6 +16,7 @@
 - How to write parallel operators
 - How to add a new graph representation
 - How to add a new frontier representation
+- How to add multiple GPU support
 - How to bind an application to python
 - How to use `thrust`/`cub`
 
