@@ -17,3 +17,7 @@
 - How to add a new frontier representation
 - How to bind an application to python
 - How to use `thrust`/`cub`
+
+### Utilities and Tools
+- Visual Studio Code
+- Sparse-formats
