@@ -1,7 +1,7 @@
 ## Developers
-- [Style Guide]()
-- [Git Workflow]()
-- [Code Structure]()
+- [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
+- Understanding the **code structure**
+- Git Workflow
 
 ### Debugging, Profiling and Testing
 - Debugging with `cuda-memcheck` and `cuda-gdb`
