@@ -1,16 +1,16 @@
-# Developers
+## Developers
 - [Style Guide]()
 - [Git Workflow]()
 - [Code Structure]()
 
-## Debugging, Profiling and Testing
+### Debugging, Profiling and Testing
 - Debugging with `cuda-memcheck` and `cuda-gdb`
 - Profiling with NVIDIA Nsight Systems and Compute
 - Unit testing with GoogleTests
 - Regression testing
 - Continuous Integration (CI)
 
-## Tutorials
+### Tutorials
 - How to create applications
 - How to write operators
 - How to add a new graph representation
