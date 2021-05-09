@@ -1,4 +1,5 @@
 ## Developers
+- Programming Model
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - Understanding the **code structure**
 - Git Workflow
@@ -7,12 +8,12 @@
 - Debugging with `cuda-memcheck` and `cuda-gdb`
 - Profiling with NVIDIA Nsight Systems and Compute
 - Unit testing with GoogleTests
-- Regression testing
+- Performance analysis
 - Continuous Integration (CI)
 
 ### Tutorials
-- How to create applications
-- How to write operators
+- How to create a new application with `cmake` support
+- How to write parallel operators
 - How to add a new graph representation
 - How to add a new frontier representation
 - How to bind an application to python
@@ -21,3 +22,10 @@
 ### Utilities and Tools
 - Visual Studio Code
 - Sparse-formats
+- Sparse matrices loaders
+
+### Performance Optimizations
+- Load balancing
+
+### Random, fun things
+- Writing sparse-matrix dense-vector multiplication using graphs
