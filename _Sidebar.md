@@ -35,7 +35,7 @@
 - Load balancing
 
 ### Random, fun things
-- Writing sparse-matrix dense-vector multiplication using graphs
+- [Writing sparse-matrix dense-vector multiplication using graphs](https://github.com/gunrock/essentials/discussions/71)
 
 ## Publications
 
