@@ -1,5 +1,9 @@
 ## Essentials
-...
+- Overview
+- Publications
+- Presentations
+- [Copyright and License](https://github.com/gunrock/essentials/blob/master/LICENSE)
+- Developers and Contributors
 
 ## Getting Started
 ...
@@ -36,7 +40,3 @@
 
 ### Random, fun things
 - [Writing sparse-matrix dense-vector multiplication using graphs](https://github.com/gunrock/essentials/discussions/71)
-
-## Publications
-
-## Presentations
