@@ -9,6 +9,7 @@
 
 ## Getting Started
 - Programming Model
+- Graph Algorithms
 
 ## Developers
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
