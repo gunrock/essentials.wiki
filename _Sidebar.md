@@ -1,5 +1,5 @@
 ## Essentials
-- Overview
+- [Overview](https://github.com/gunrock/essentials/wiki/Overview)
 - [Publications](https://github.com/gunrock/essentials/wiki/Publications)
 - [Presentations](https://github.com/gunrock/essentials/wiki/Presentations)
 - [Copyright and License](https://github.com/gunrock/essentials/blob/master/LICENSE)
