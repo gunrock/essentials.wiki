@@ -8,10 +8,9 @@
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
 
 ## Getting Started
-...
+- Programming Model
 
 ## Developers
-- Programming Model
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - Understanding the **code structure**
 - Git Workflow
