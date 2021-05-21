@@ -1,6 +1,6 @@
 ## TLDR;
 - Style conventions, [`snake_case`](https://en.wikipedia.org/wiki/Snake_case) not [`CamelCase`](https://en.wikipedia.org/wiki/Camel_case),
-- Clang-format, based on `Chromium` (https://github.com/gunrock/essentials/blob/master/.clang-format),
+- Clang-format, based on [`Chromium`](https://github.com/gunrock/essentials/blob/master/.clang-format),
 - Dogxygen for code commenting, use `/** ... */` for code blocks and `///` for in-line commenting,
 - Recommended IDE: **Visual Studio Code** with support for `clang-format` and Doxygen.
 
