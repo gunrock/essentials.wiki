@@ -4,6 +4,8 @@
 - [Presentations](https://github.com/gunrock/essentials/wiki/Presentations)
 - [Copyright and License](https://github.com/gunrock/essentials/blob/master/LICENSE)
 - Developers and Contributors
+  - [Essentials](https://github.com/gunrock/essentials/graphs/contributors)
+  - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
 
 ## Getting Started
 ...
