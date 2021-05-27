@@ -11,6 +11,9 @@
 - Programming Model
 - Graph Algorithms
 
+## Experimentals
+- [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos)
+
 ## Developers
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - Understanding the **code structure**
