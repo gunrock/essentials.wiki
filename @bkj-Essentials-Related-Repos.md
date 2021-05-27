@@ -2,37 +2,37 @@ Partial list of projects that @bkj worked on from Nov 2020 - May 2021.
 
 # Pretty Clean
 
-+ bkj/mgpu_sssp - MultiGPU SSSP implementation, using thrust + NCCL.  Equivalent to VN HIVE workload.
++ github.com/bkj/mgpu_sssp - MultiGPU SSSP implementation, using thrust + NCCL.  Equivalent to VN HIVE workload.
 
-+ bkj/cuda_ppr - CUDA PPR (Parallel PageRank Nibble) implementation, using `thrust`
++ github.com/bkj/cuda_ppr - CUDA PPR (Parallel PageRank Nibble) implementation, using `thrust`
 
-+ bkj/application_classification
++ github.com/bkj/application_classification
     - branch:master - re-worked single GPU implementation of application classification
     - branch:dev/mgpu - MGPU implementation using thrust.  Performance issues because of blocking `cudaMalloc` and `cudaFree`
     - branch:dev/mgpu_manual_reduce - changes to `dev/mgpu` to remove performance issues by doing manual memory management.  A little ugly, so haven't merged to `dev/mgpu` or `master` yet.
 
-+ bkj/essentials - workspace for all of my `essentials` experiments
++ github.com/bkj/essentials - workspace for all of my `essentials` experiments
     - I think most everything interesting here has been merged to `gunrock/essentials`
 
-+ bkj/python_essentials - Python wrappers for `essentials` using `pybind11` and `pytorch`
++ github.com/bkj/python_essentials - Python wrappers for `essentials` using `pybind11` and `pytorch`
     - Works, but may be unstable w.r.t. changes in `pytorch`, `cudnn`, and `cuda` versions
 
-+ bkj/essentials_guides
++ github.com/bkj/essentials_guides
     - Markdown guides to getting started w/ essentials
 
-+ bkj/mgpu_test
++ github.com/bkj/mgpu_test
     - Scratch repository for experiments w/ MGPU filters in `thrust`
 
 # Less Clean
 
-= cfld/cugraph
+= github.com/cfld/cugraph
     - Fork of `cugraph` showing how to bind to `essentials` APIs
 
-- bkj/async-queue-paper (private -- can give access)
+- github.com/bkj/async-queue-paper (private -- can give access)
     - Scratch repository for async cuda experiments
     
-- cfld/cuda-async-bfs (private -- can give access)
+- github.com/cfld/cuda-async-bfs (private -- can give access)
     - Minimal implementation of async BFS in CUDA
 
-- owensgroup/graphblas_proj
+- github.com/owensgroup/graphblas_proj
     - branch:??? -- MGPU implementation of `graph_projections` HIVE workload
