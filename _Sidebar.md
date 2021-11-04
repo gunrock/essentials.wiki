@@ -27,7 +27,7 @@
 - Continuous Integration (CI)
 
 ### Tutorials
-- How to write a new graph algorithm
+- [How to write a new graph algorithm](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm-(w---cmake))
 - How to write parallel operators
 - How to add a new graph representation
 - How to add a new frontier representation
