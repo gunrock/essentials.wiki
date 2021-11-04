@@ -146,7 +146,7 @@ This is boilerplate code that'll be the same for most applications.
 Read the comments inline below for details.
 
 ```c++
-#include <gunrock/applications/application.hxx>
+#include <gunrock/algorithms/algorithms.hxx>
 
 // Include the application code -- we'll comment this out now so we can compile a test quickly.
 // #include <gunrock/algorithms/my_sssp.hxx>
@@ -290,12 +290,12 @@ int main(int argc, char** argv) {
 
 Finally, go back to the top of the file and uncomment
 ```c++
-#include <gunrock/applications/my_sssp.hxx>
+#include <gunrock/algorithms/my_sssp.hxx>
 ```
 
 so that this script can see the implementation you'll be writing in the next step.
 
-This is the entirity of `examples/my_sssp.cu`.  As noted above, this won't compile, because `gunrock/applications/my_sssp.hxx` doesn't exist yet ... so let's move on to implementing that.
+This is the entirity of `examples/my_sssp.cu`.  As noted above, this won't compile, because `gunrock/algorithms/my_sssp.hxx` doesn't exist yet ... so let's move on to implementing that.
 
 For reference, tour entire `examples/my_sssp.cu` should look like the code [here](https://github.com/bkj/essentials_guides/blob/main/0_getting_started/examples/my_sssp/my_sssp.cu).
 
