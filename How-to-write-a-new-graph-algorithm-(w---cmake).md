@@ -1,4 +1,5 @@
-Tutorial Author: @bkj
+* Author: [@bkj](https://github.com/bkj)
+* Original Repository: [bkj/essentials_guide](https://github.com/bkj/essentials_guides)
 
 This document is intended as a reference for someone trying to implement their first `gunrock/essentials` application. As an example, I'll walk you through re-implementing single-source shortest paths (`sssp`).  This application already exists in `essentials`, but we'll use a different name (`my_sssp`) so you can see all of the steps.
 
