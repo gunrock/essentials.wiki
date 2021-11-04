@@ -27,7 +27,7 @@
 - Continuous Integration (CI)
 
 ### Tutorials
-- How to create a new application with `cmake` support
+- How to write a new graph algorithm (w/ `cmake`)
 - How to write parallel operators
 - How to add a new graph representation
 - How to add a new frontier representation
