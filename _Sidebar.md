@@ -33,7 +33,7 @@
 - How to add a new frontier representation
 - How to add multiple GPU support
 - How to bind an application to python
-- How to use `thrust`/`cub`
+- [How to use `thrust`/`cub`](https://docs.nvidia.com/cuda/thrust/index.html)
 
 ### Utilities and Tools
 - Visual Studio Code
