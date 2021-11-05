@@ -100,12 +100,18 @@ The most important file is `context.hxx`, which implements a hardware context th
 │       │   └── stream_management.hxx
 ```
 
+### Matrix formats, not exactly complete containers, but if you're looking for a quick sparse-matrices formats.
 ```
 │       ├── formats
 │       │   ├── coo.hxx
 │       │   ├── csc.hxx
 │       │   ├── csr.hxx
 │       │   └── formats.hxx
+```
+
+### Framework of gunrock (includes `enactor`, `problem`, `frontier` and all of the `operators`).
+These files are intended to be well documented, so, if you have any questions about the APIs, this is the place to check!
+```
 │       ├── framework
 │       │   ├── framework.hxx
 │       │   ├── enactor.hxx
@@ -120,6 +126,11 @@ The most important file is `context.hxx`, which implements a hardware context th
 │       │   │   ├── for
 │       │   │   └── uniquify
 │       │   └── experimental
+```
+
+### Graph data structure for Gunrock. Contains multiple "views".
+Views such as `coo`, `csr`, `csc`, allow you to view the `graph_t` struct as one or more of those formats. Note that some internal implementation may require a certain view, and would not compile if the application doesn't support it and is using incompatible APIs.
+```
 │       ├── graph
 │       │   ├── build.hxx
 │       │   ├── conversions
@@ -130,9 +141,20 @@ The most important file is `context.hxx`, which implements a hardware context th
 │       │   ├── graph.hxx
 │       │   ├── properties.hxx
 │       │   └── vertex_pair.hxx
+```
+
+### All the input-output handling goes here, so far, we only support matrix market format.
+```
 │       ├── io
 │       │   └── matrix_market.hxx
+
+### Useful gunrock utilities.
+```
 │       ├── util
+```
+
+### Error handling and memory managers.
+```
 │       ├── error.hxx
 │       ├── memory.hxx
 │       └── virtual_memory.hxx
