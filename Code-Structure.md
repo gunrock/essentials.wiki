@@ -4,6 +4,8 @@ sudo apt-get install tree
 tree /path/to/essentials
 ```
 
+***
+
 ### Basic docs and license.
 ```
 .
