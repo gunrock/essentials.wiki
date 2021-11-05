@@ -8,7 +8,7 @@ The "File" column in the table below shows, which within these applications' imp
 | A* Search                                       | astar     | v0.5.x     |            |
 | Betweenness Centrality                          | bc        | v1.x.x     | v0.0.1     |
 | Breadth-First Search                            | bfs       | v1.x.x     | v0.0.1     |
-| Connected Components                            | cc        | v1.x.x     |            |
+| Connected Components                            | cc        | v1.x.x     | 🌟         |
 | Graph Coloring                                  | color     | v1.x.x     | v0.0.1     |
 | Geolocation                                     | geo       | v1.x.x     | v0.0.1     |
 | RMAT Graph Generator                            | grmat     | v0.5.x     |            |
@@ -16,22 +16,24 @@ The "File" column in the table below shows, which within these applications' imp
 | Hyperlink-Induced Topic Search                  | hits      | v1.x.x     | v0.0.1     |
 | K-Core Decomposition                            | kcore     | v1.x.x     | v0.0.1     |
 | K-Nearest Neighbors                             | knn       | v1.x.x     |            |
-| Louvain Modularity                              | louvain   | v1.x.x     |            |
+| Louvain Modularity                              | louvain   | v1.x.x     | 🌟         |
 | Label Propagation                               | lp        | v0.5.x     |            |
 | MaxFlow                                         | mf        | v1.x.x     |            |
-| Minimum Spanning Tree                           | mst       | v0.5.x     |            |
+| Minimum Spanning Tree                           | mst       | v0.5.x     | 🌟         |
 | PageRank                                        | pr        | v1.x.x     | v0.0.1     |
 | Local Graph Clustering                          | pr_nibble | v1.x.x     | v0.0.1     |
 | Graph Projections                               | proj      | v1.x.x     |            |
-| Random Walk                                     | rw        | v1.x.x     |            |
+| Random Walk                                     | rw        | v1.x.x     | 🌟         |
 | GraphSAGE                                       | sage      | v1.x.x     |            |
 | Stochastic Approach for Link-Structure Analysis | salsa     | v0.5.x     |            |
-| Subgraph Matching                               | sm        | v1.x.x     |            |
+| Subgraph Matching                               | sm        | v1.x.x     | 🌟         |
 | Shared Nearest Neighbors                        | snn       | v1.x.x     |            |
 | Scan Statistics                                 | ss        | v1.x.x     |            |
 | Sparse-Matrix Vector Multiplication             | spmv      |            | v0.0.1     |
 | Single Source Shortest Path                     | sssp      | v1.x.x     | v0.0.1     |
-| Triangle Counting                               | tc        | v1.x.x     |            |
+| Triangle Counting                               | tc        | v1.x.x     | 🌟         |
 | Top K                                           | topk      | v0.5.x     |            |
 | Vertex Nomination                               | vn        | v1.x.x     |            |
 | Who To Follow                                   | wtf       | v0.5.x     |            |
+
+(🌟 are priority ports, and we're interested in porting them as soon as possible)
