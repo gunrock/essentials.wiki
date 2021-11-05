@@ -9,7 +9,7 @@
 
 ## Getting Started
 - [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
-- Graph Algorithms
+- [Graph Algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms)
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
