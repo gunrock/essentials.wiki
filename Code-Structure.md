@@ -59,6 +59,7 @@
 │       │   ├── experimental
 │       │   │   └── async
 │       │   │       └── bfs.hxx
+```
 
 ### ... algorithms continued.
 ```
@@ -74,12 +75,17 @@
 │       │   └── sssp.hxx
 ```
 
-### 
+### Useful container implementations/wrappers, such as `vector_t`.
 ```
 │       ├── container
 │       │   ├── array.hxx
 │       │   ├── queue.hxx
 │       │   └── vector.hxx
+```
+
+### CUDA support, from atomics to barriers. 
+The most important file is `context.hxx`, which implements a hardware context that gets used everywhere in the library.
+```
 │       ├── cuda
 │       │   ├── atomic_functions.hxx
 │       │   ├── context.hxx
@@ -92,7 +98,9 @@
 │       │   ├── intrinsics.hxx
 │       │   ├── launch_box.hxx
 │       │   └── stream_management.hxx
-│       ├── error.hxx
+```
+
+```
 │       ├── formats
 │       │   ├── coo.hxx
 │       │   ├── csc.hxx
@@ -125,6 +133,7 @@
 │       ├── io
 │       │   └── matrix_market.hxx
 │       ├── util
+│       ├── error.hxx
 │       ├── memory.hxx
 │       └── virtual_memory.hxx
 ```
