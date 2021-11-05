@@ -8,7 +8,7 @@
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
 
 ## Getting Started
-- Programming Model
+- [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - Graph Algorithms
 
 ## Experimentals
