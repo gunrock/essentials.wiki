@@ -16,7 +16,7 @@
 
 ## Developers
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
-- Understanding the **code structure**
+- [Understanding the **code structure**](https://github.com/gunrock/essentials/wiki/Code-Structure)
 - Git Workflow
 
 ### Debugging, Profiling and Testing
