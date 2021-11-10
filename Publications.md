@@ -1,3 +1,7 @@
+Muhammad A. Awad, Saman Ashkiani, Serban D. Porumbescu, and John D. Owens. **Dynamic Graphs on the GPU**. In Proceedings of the 34th IEEE International Parallel and Distributed Processing Symposium, IPDPS 2020, pages 739&ndash;748, May 2020.
+[[DOI](http://dx.doi.org/10.1109/IPDPS47924.2020.00081) |
+[http](https://escholarship.org/uc/item/48j4k7np)]
+
 Muhammad Osama, Minh Truong, Carl Yang, Aydin Buluç and John D. Owens. **Graph Coloring on the GPU**. In Proceedings of the 33rd IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW '19, pages 231&ndash;240, May 2019.
 [[DOI](https://doi.org/10.1109/IPDPSW.2019.00046) |
 [http](https://escholarship.org/uc/item/6kp4p18t)]
