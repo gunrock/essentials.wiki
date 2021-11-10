@@ -1,3 +1,5 @@
+IPDPS 2020, **Dynamic Graphs on the GPU**, Feb 2020. [[slides](https://github.com/maawad/maawad.github.io/blob/master/talks/GpuDynamicGraphs_IPDPS20.pdf) | [video](https://youtu.be/gRq2GAgCK_E)]
+
 FOSDEM 2020, **Gunrock: High-Performance Graph Analytics for the GPU**, Feb 2020. [[slides](https://fosdem.org/2020/schedule/event/graph_gunrock/attachments/slides/3674/export/events/attachments/graph_gunrock/slides/3674/Gunrock_FOSDEM.pdf) | [video](https://fosdem.org/2020/schedule/event/graph_gunrock/)]
 
 GrAPL 2019, **Graph Coloring on the GPU**, May 2019. [[slides](https://github.com/gunrock/docs/blob/master/_media/Graph%20Coloring%20on%20the%20GPU_Presentation.pdf)]
