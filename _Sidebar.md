@@ -18,8 +18,6 @@
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
-- Design Choice: Frontier Interface
-- Design Choice: Allocating Data
 
 ## Developers
 - [API](https://github.com/gunrock/essentials/wiki/API)
@@ -42,6 +40,10 @@
 - How to add multiple GPU support
 - How to bind an application to python
 - [How to use `thrust`/`cub`](https://docs.nvidia.com/cuda/thrust/index.html)
+
+### Design Choices
+- Frontier Abstraction
+- Allocating Data for an Algorithm
 
 ### Utilities and Tools
 - Visual Studio Code
