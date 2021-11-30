@@ -10,9 +10,10 @@
 ## Getting Started
 - [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Graph Algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms)
-- [Essentials For Linux](https://github.com/gunrock/essentials/wiki/Essentials-For-Linux)
-- [Essentials For Windows](https://github.com/gunrock/essentials/wiki/Essentials-For-Windows)
-- [Essentials For Max OSX](https://developer.nvidia.com/nvidia-cuda-toolkit-developer-tools-mac-hosts)
+- Getting Essentials
+  - [Essentials For Linux](https://github.com/gunrock/essentials/wiki/Essentials-For-Linux)
+  - [Essentials For Windows](https://github.com/gunrock/essentials/wiki/Essentials-For-Windows)
+  - [Essentials For Max OSX](https://developer.nvidia.com/nvidia-cuda-toolkit-developer-tools-mac-hosts)
 
 
 ## Experimentals
