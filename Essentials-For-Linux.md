@@ -1,0 +1,51 @@
+This page covers the process of getting Essentials for Linux and how one may run the provided examples. We do not provide a compiled binary of Essentials/Gunrock for any environment.
+
+## Minimum Requirements
+- [NVIDIA CUDA Supported Linux Distros](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#system-requirements), our development is on Ubuntu 18.04 and 20.04.
+- Supported GCC, G++ (also listed in Table 1. Native Linux Distribution Support).
+- CUDA 11.2 or higher, the latest CUDA version is recommended.
+- CMake version 3.19 or higher.
+- Thrust, CUB, and ModernGPU ([downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
+
+## Download
+
+- Clone using `git`
+```bash
+git clone https://github.com/gunrock/essentials.git
+```
+- Download ZIP
+```bash
+wget --no-check-certificate https://github.com/gunrock/essentials/archive/refs/heads/master.zip
+```
+
+## Building Essentials
+- Once you have the correct `cmake` version installed, which can be checked by `cmake --version`, follow the following steps:
+
+```bash
+cd essentials
+mkdir build && cd build
+cmake .. 
+```
+
+- You can now build all applications using:
+```bash
+make
+```
+- Or build a specific application using (`sssp` for example):
+```bash
+make sssp
+```
+- All examples are compiled in `bin` in your `build` directory, to run an example:
+```bash
+./bin/sssp ../datasets/chesapeake/chesapeake.mtx
+```
+- Example output:
+```bash
+./bin/sssp ../datasets/chesapeake/chesapeake.mtx
+Single Source = 0
+GPU distances[:40] = 0 2 2 2 2 2 1 1 2 2 1 1 1 2 2 2 2 2 2 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1
+CPU Distances[:40] = 0 2 2 2 2 2 1 1 2 2 1 1 1 2 2 2 2 2 2 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1
+GPU Elapsed Time : 2.20403 (ms)
+CPU Elapsed Time : 0.003 (ms)
+Number of errors : 0
+```
