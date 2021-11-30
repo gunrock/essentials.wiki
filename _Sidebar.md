@@ -10,7 +10,9 @@
 ## Getting Started
 - [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Graph Algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms)
-- [For Windows](https://github.com/gunrock/essentials/wiki/Windows)
+- [Essentials For Linux](https://github.com/gunrock/essentials/wiki/Essentials-For-Linux)
+- [Essentials For Windows](https://github.com/gunrock/essentials/wiki/Essentials-For-Windows)
+
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
