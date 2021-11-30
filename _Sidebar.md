@@ -53,6 +53,9 @@
 
 ### Performance Optimizations
 - Load balancing
+- Frontier Re-sizing
+- Fused Kernels
+- Self-Manage Frontiers
 
 ### Random, fun things
 - [Writing sparse-matrix dense-vector multiplication using graphs](https://github.com/gunrock/essentials/discussions/71)
