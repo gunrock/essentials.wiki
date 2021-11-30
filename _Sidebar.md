@@ -42,6 +42,7 @@
 - [How to use `thrust`/`cub`](https://docs.nvidia.com/cuda/thrust/index.html)
 
 ### Design Choices
+- Graph Abstraction
 - Frontier Abstraction
 - Allocating Data for an Algorithm
 
