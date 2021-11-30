@@ -1,0 +1,13 @@
+This document is intended as an overview of essentials API, we do not intend to keep this fully up-to-date, so if you're interested in the actual API and the respective documentation, please refer to the Doxygen files or the code itself.
+
+## Problem
+...
+
+## Enactor
+...
+
+## Operator
+...
+
+## Frontier
+...
