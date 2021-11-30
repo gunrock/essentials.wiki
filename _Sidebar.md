@@ -10,11 +10,13 @@
 ## Getting Started
 - [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Graph Algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms)
+- [For Windows](https://github.com/gunrock/essentials/wiki/Windows)
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
 
 ## Developers
+- [API](https://github.com/gunrock/essentials/wiki/API)
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - [Understanding the **code structure**](https://github.com/gunrock/essentials/wiki/Code-Structure)
 - [Git Workflow](https://github.com/gunrock/essentials/wiki/Git-Workflow)
