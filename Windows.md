@@ -1,0 +1,3 @@
+We have made no effort to support `gunrock/essentials` or `gunrock/gunrock` natively on Windows system. However, if you have Windows 10 or above, you can download and install [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install) and seamlessly run `essentials` with full [CUDA](https://docs.nvidia.com/cuda/wsl-user-guide/index.html) support.
+
+We also recommend looking at [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) for development. If any of these links are broken or out-dated, please let us know (and also Google's your friend to find the relevant installation docs.)
