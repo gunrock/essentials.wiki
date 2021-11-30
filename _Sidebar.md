@@ -18,6 +18,8 @@
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
+- Design Choice: Frontier Interface
+- Design Choice: Allocating Data
 
 ## Developers
 - [API](https://github.com/gunrock/essentials/wiki/API)
