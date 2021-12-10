@@ -27,6 +27,19 @@ We now have a graph `G`, defined using `my_graph_t` with a `csr_v_t` as the view
 G.template set<csr_v_t>(num_rows, num_nonzeros, row_offsets, column_indices, values);
 ```
 
+#### Construct using a graph builder
+A simpler way to build the graph is to use the `build::` helper functions, where you pass in the compressed sparse row data and it returns the generated graph.
+```cpp
+auto G = graph::build::from_csr<memory_space_t::device, graph::view_t::csr>(
+    csr.number_of_rows,               // rows
+    csr.number_of_columns,            // columns
+    csr.number_of_nonzeros,           // nonzeros
+    csr.row_offsets.data().get(),     // row_offsets
+    csr.column_indices.data().get(),  // column_indices
+    csr.nonzero_values.data().get()   // values
+);  // supports row_indices and column_offsets (default = nullptr)
+```
+
 ### Using the graph
 Graph class has many useful members, which you can access in the `__device__` code. Even if the graph is declared on [`memory::memory_space_t::device`](https://github.com/gunrock/essentials/blob/master/include/gunrock/memory.hxx#L23-L34) constants members (like the number of vertices or edges within a graph) are also available in the `__host__` code. To see all the available APIs, see the [implementation](https://github.com/gunrock/essentials/blob/master/include/gunrock/graph/graph.hxx).
 
