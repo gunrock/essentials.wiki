@@ -1,7 +1,66 @@
 This document is intended as an overview of essentials API, we do not intend to keep this fully up-to-date, so if you're interested in the actual API and the respective documentation, please refer to the Doxygen files or the code itself. You can also check out the tutorial on ["How to write a new graph algorithm"](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm-(w---cmake)) for more information.
 
 ## Graph
-...
+Graph APIs are very fundamental to essentials, we will go through the process from construction to usage. First, it is important to identify that a graph can be constructed with multiple views. A graph view is how a graph in essentials is stored and is "communicated" with. As of writing this document, we currently support three different views: compressed sparse row (CSR), compressed sparse column (CSC), and coordinate format (COO). You can read more about these sparse formats on the web. In the following example, we will use CSR as our graph view, but just know that a graph can be constructed with more than one view as well (we will show an example of that later).
+
+### Constructing the graph
+```cpp
+// Define vertex, edge, weight types.
+using vertex_t = int;
+using edge_t = int;
+using weight_t = float;
+
+// Define CSR view type.
+using csr_v_t = graph::graph_csr_t<vertex_t, edge_t, weight_t>
+
+// Define the graph type.
+using my_graph_t = graph::graph_t<
+    memory::memory_space_t::device, // construct graph on device.
+    vertex_t, edge_t, weight_t, csr_v_t>;
+
+my_graph_t G;
+```
+We now have a graph `G`, defined using `my_graph_t` with a `csr_v_t` as the view. Once a graph is created, to actually use it, we must set the underlying CSR data.
+
+```cpp
+// Where the parameters for the csr matrix are passed in.
+G.template set<csr_v_t>(num_rows, num_nonzeros, row_offsets, column_indices, values);
+```
+
+### Using the graph
+Graph class has many useful members, which you can access in the `__device__` code. Even if the graph is declared on [`memory::memory_space_t::device`](https://github.com/gunrock/essentials/blob/master/include/gunrock/memory.hxx#L23-L34) constants members (like the number of vertices or edges within a graph) are also available in the `__host__` code. To see all the available APIs, see the [implementation](https://github.com/gunrock/essentials/blob/master/include/gunrock/graph/graph.hxx).
+
+In your `__host__` code, you can do the following:
+```cpp
+auto num_vertices = G.get_number_of_vertices();
+auto num_edges = G.get_number_of_edges();
+std::cout << "\tNumber of Graph Representations = "
+          << G.number_of_graph_representations() << std::endl;
+std::cout << "\tContains CSR Representation? " << std::boolalpha
+          << G.template contains_representation<csr_view_t>() << std::endl;
+```
+
+Or in your `__device__` code, you can do the following:
+```cpp
+auto source = 2;
+auto edge = 1;
+
+auto num_vertices = G.get_number_of_vertices();
+auto num_edges = G.get_number_of_edges();
+auto num_neighbors = G.get_number_of_neighbors(source);
+auto source_vertex = G.get_source_vertex(edge);
+auto destination_vertex = G.get_destination_vertex(edge);
+auto edge_weight = G.get_edge_weight(edge);
+```
+
+### Operations on the graph
+The `graph::` namespace provides helpful functions.
+```cpp
+thrust::device_vector<vertex_t> histogram(sizeof(vertex_t) * 8 + 1);
+graph::build_degree_histogram(G, histogram.data().get());
+```
+
+See a more complete example of using graph APIs in [test_graph.cu](https://github.com/gunrock/essentials/blob/master/unittests/graph/test_graph.cu) unit test.
 
 ## Problem
 ...
