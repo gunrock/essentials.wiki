@@ -23,7 +23,8 @@
 ## Developers
 - [Programming Interface (API)](https://github.com/gunrock/essentials/wiki/API)
   - [`gunrock::graph_t`](https://github.com/gunrock/essentials/wiki/API#graph)
-  - [`gunrock::operators`](https://github.com/gunrock/essentials/wiki/API#operator)
+  - [`gunrock::operators::`](https://github.com/gunrock/essentials/wiki/API#operator)
+  - [`gunrock::frontier_t`](https://github.com/gunrock/essentials/wiki/API#frontier)
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - [Understanding the **code structure**](https://github.com/gunrock/essentials/wiki/Code-Structure)
 - [Git Workflow](https://github.com/gunrock/essentials/wiki/Git-Workflow)
