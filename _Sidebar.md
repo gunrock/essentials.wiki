@@ -21,7 +21,7 @@
 - [Boolmap Frontier](https://github.com/gunrock/essentials/tree/boolmap) branch
 
 ## Developers
-- [API](https://github.com/gunrock/essentials/wiki/API)
+- [Programming Interface (API)](https://github.com/gunrock/essentials/wiki/API)
   - [Graph](https://github.com/gunrock/essentials/wiki/API#graph)
 - [Style Guide](https://github.com/gunrock/essentials/wiki/Style-Guide)
 - [Understanding the **code structure**](https://github.com/gunrock/essentials/wiki/Code-Structure)
