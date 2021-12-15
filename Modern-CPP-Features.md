@@ -27,3 +27,6 @@ class graph_t : public graph_view_t... {
     // ... implementation.
 }
 ```
+
+## [Constexpr](https://en.cppreference.com/w/cpp/language/constexpr) (since C++11)
+> constexpr - specifies that the value of a variable or function can appear in constant expressions
