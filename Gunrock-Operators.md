@@ -10,7 +10,7 @@ The following are a variety of operators we support within Gunrock (`gunrock/ess
 | Uniquify        | `uniquify::`       | A uniquify operator takes in an input frontier and attempts to deduplicate it. If needed, we can achieve 100% deduplication if it is specified using sorting. | Single-Source Shortest Path | CUDA        |
 
 ## Operators supported in `gunrock/gunrock` (and not in `gunrock/essentials`)
-The following list is work to be ported over to `gunrock/essentials`:
+The following list is work to be ported over to `gunrock/essentials`.
 | Operator        | Namespace          | Description | Notes | Use Case |             |
 |-----------------|--------------------|-------------|----------|----|-------------|
 | Segmented Intersection | `intersection::`        | (misleading description from original gunrock) A segmented intersection operator takes two input node frontiers with the same length, or an input edge frontier, and generates both the number of total intersections and the intersected node IDs as the new frontier. | For `essentials`, it might be better to have `intersection` as a `graph_t` primitive for each vertex and neighbor list instead of a separate operator. A separate operator could be intersecting two frontiers (but that is less useful, and not exactly segmented intersection). | Triangle Counting | CUDA        |
