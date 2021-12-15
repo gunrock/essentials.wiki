@@ -23,7 +23,7 @@
 - [Hypergraphs](https://github.com/owensgroup/hypergraphs) (private)
 
 ## Developers
-- [Modern C++ Features to know](https://github.com/gunrock/essentials/wiki/Modern-CPP-Features)
+- [Modern C++ Features](https://github.com/gunrock/essentials/wiki/Modern-CPP-Features)
 - [Programming Interface (API)](https://github.com/gunrock/essentials/wiki/API)
   - [`gunrock::graph_t`](https://github.com/gunrock/essentials/wiki/API#graph)
   - [`gunrock::operators::`](https://github.com/gunrock/essentials/wiki/API#operator)
