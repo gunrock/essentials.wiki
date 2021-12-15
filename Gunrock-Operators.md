@@ -1,5 +1,9 @@
 The following are a variety of operators we support within Gunrock (`gunrock/essentials`), and a short description explaining the intended use. You can find lots of examples of these operators being used to implement the [graph algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms) within the library's source code (see: [`essentials/include/gunrock/algorithms/`](https://github.com/gunrock/essentials/tree/master/include/gunrock/algorithms).)
 
+```cpp
+using namespace gunrock::operators;
+```
+
 | Operator        | Namespace          | Description | Examples |             |
 |-----------------|--------------------|-------------|----------|-------------|
 | Advance         | `advance::`        | An advance operator generates a new frontier from the current frontier by visiting the neighbors of the current frontier. A frontier can consist of either vertices or edges, and an advance step can input and output either kind of frontier. Advance is an irregularly-parallel operation for two reasons: 1) different vertices in a graph have different numbers of neighbors and 2) vertices share neighbors. Thus a vertex in an input frontier map to multiple output items. An efficient advance is the most significant challenge of a GPU implementation. | Breadth-First Search, Single-Source Shortest Path, ... | CUDA        |
@@ -11,6 +15,10 @@ The following are a variety of operators we support within Gunrock (`gunrock/ess
 
 ## Operators supported in `gunrock/gunrock` (and not in `gunrock/essentials`)
 The following list is work to be ported over to `gunrock/essentials`.
+```cpp
+using namespace gunrock::oprtr;
+```
+
 | Operator        | Namespace          | Description | Notes | Use Case |             |
 |-----------------|--------------------|-------------|----------|----|-------------|
 | Segmented Intersection | `intersection::`        | (misleading description from original gunrock) A segmented intersection operator takes two input node frontiers with the same length, or an input edge frontier, and generates both the number of total intersections and the intersected node IDs as the new frontier. | For `essentials`, it might be better to have `intersection` as a `graph_t` primitive for each vertex and neighbor list instead of a separate operator. A separate operator could be intersecting two frontiers (but that is less useful, and not exactly segmented intersection). | Triangle Counting | CUDA        |
