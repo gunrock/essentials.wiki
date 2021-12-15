@@ -2,9 +2,9 @@ The following are a variety of operators we support within Gunrock (`gunrock/ess
 
 | Operator        | Namespace          | Description | Examples |             |   |
 |-----------------|--------------------|-------------|----------|-------------|---|
-| Advance         | `advance::`        |             |          | CUDA        |   |
-| Filter          | `filter::`         |             |          | CUDA        |   |
+| Advance         | `advance::`        | An advance operator generates a new frontier from the current frontier by visiting the neighbors of the current frontier. A frontier can consist of either vertices or edges, and an advance step can input and output either kind of frontier. Advance is an irregularly-parallel operation for two reasons: 1) different vertices in a graph have different numbers of neighbors and 2) vertices share neighbors. Thus a vertex in an input frontier map to multiple output items. An efficient advance is the most significant challenge of a GPU implementation. |          | CUDA        |   |
+| Filter          | `filter::`         | A filter operator generates a new frontier from the current frontier by choosing a subset of the current frontier based on programmer-specified criteria. Each input item maps to invalid or one output item. |          | CUDA        |   |
 | Batch           | `batch::`          |             |          | std::thread |   |
-| For             | `for::`            |             |          | CUDA        |   |
-| Neighbor Reduce | `neighborreduce::` |             |          | CUDA        |   |
+| For             | `for::`            | A parallel-for with user-defined computation over each vertex, edge, or weight of the graph. |          | CUDA        |   |
+| Neighbor Reduce | `neighborreduce::` | A neighbor-reduce operator uses the advance operator to visit the neighbor list of each item in the input frontier and performs a segmented reduction over the neighborhood (neighbor list) generated via the advance. |          | CUDA        |   |
 | Uniquify        | `uniquify::`       |             |          | CUDA        |   |
