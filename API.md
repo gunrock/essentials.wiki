@@ -130,7 +130,7 @@ operators::advance::execute<operators::load_balance_t::block_mapped,
 
 ```cpp
 auto f = [&](std::size_t job_idx) -> float {
-    return 0.0f; // ... elapsed time.
+    return 0.0f; // ... return elapsed time of one job.
   };
 
 std::size_t n_jobs = 10;
