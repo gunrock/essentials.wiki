@@ -82,7 +82,61 @@ See a more complete example of using graph APIs in [test_graph.cu](https://githu
 ...
 
 ## Operator
-...
+[As described briefly](https://github.com/gunrock/essentials/wiki/Programming-Model), operators in Essentials are parallel primitives that perform operations on frontiers or graphs. We offer a range of operators, which are all found under `include/gunrock/framework/operators/`. All of these operators, their [configurations](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/configs.hxx), and related APIs are accessible using the following include and namespace:
+
+```cpp
+#include <gunrock/framework/operators/operators.hxx>
+using namespace operators;
+```
+
+### Some example APIs... (using `advance`)
+[Advance](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/advance/advance.hxx) is a traversal operator, which takes in an input frontier of vertices or edges, and generates an output frontier containing all of the neighboring vertices or edges. Advance can be called using a [beginner](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/advance/advance.hxx#L129-L198) API, which simplifies the interface, or an [expert](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/advance/advance.hxx#L29-L99) API allowing more control over the input and output parameters.
+
+#### A simple call to advance.
+```cpp
+auto sample_lambda = [=] __host__ __device__(
+                             vertex_t const& source,    // ... source
+                             vertex_t const& neighbor,  // neighbor
+                             edge_t const& edge,        // edge
+                             weight_t const& weight     // weight (tuple).
+                             ) -> bool {
+    // Do something on the source, neighbor, edge, weight tuple.
+};
+
+// Execute advance operator on the provided lambda.
+operators::advance::execute(G, E, sample_lambda, context);
+```
+
+#### An expert call to advance.
+```cpp
+auto sample_lambda = [=] __host__ __device__(
+                             vertex_t const& source,    // ... source
+                             vertex_t const& neighbor,  // neighbor
+                             edge_t const& edge,        // edge
+                             weight_t const& weight     // weight (tuple).
+                             ) -> bool {
+    // Do something on the source, neighbor, edge, weight tuple.
+};
+
+// Execute advance operator on the provided lambda.
+operators::advance::execute<operators::load_balance_t::block_mapped,
+                            operators::advance_direction_t::forward,
+                            operators::advance_io_type_t::graph,
+                            operators::advance_io_type_t::none>(
+    G, E, sample_lambda, context);
+```
+
+### Some example APIs... (using [`batch`](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/batch/batch.hxx#L25-L29))
+
+```cpp
+auto f = [&](std::size_t job_idx) -> float {
+    return 0.0f; // ... elapsed time.
+  };
+
+std::size_t n_jobs = 10;
+thrust::host_vector<float> total_elapsed(1);
+operators::batch::execute(f, n_jobs, total_elapsed.data());
+```
 
 ## Frontier
 ...
