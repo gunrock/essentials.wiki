@@ -8,3 +8,8 @@ The following are a variety of operators we support within Gunrock (`gunrock/ess
 | For             | `for::`            | A parallel-for with user-defined computation over each vertex, edge, or weight of the graph. |          | CUDA        |
 | Neighbor Reduce | `neighborreduce::` | A neighbor-reduce operator uses the advance operator to visit the neighbor list of each item in the input frontier and performs a segmented reduction over the neighborhood (neighbor list) generated via the advance. |          | CUDA        |
 | Uniquify        | `uniquify::`       | A uniquify operator takes in an input frontier and attempts to deduplicate it. If needed, we can achieve 100% deduplication if it is specified using sorting. |          | CUDA        |
+
+### Operators supported in `gunrock/gunrock` (and not in `gunrock/essentials`):
+| Operator        | Namespace          | Description | Examples |             |
+|-----------------|--------------------|-------------|----------|-------------|
+| Segmented intersection | `intersection::`        | A segmented intersection operator takes two input node frontiers with the same length, or an input edge frontier, and generates both the number of total intersections and the intersected node IDs as the new frontier. |          | CUDA        |
