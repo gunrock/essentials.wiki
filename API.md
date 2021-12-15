@@ -134,7 +134,7 @@ auto f = [&](std::size_t job_idx) -> float {
   };
 
 std::size_t n_jobs = 10;
-thrust::host_vector<float> total_elapsed(1);
+std::vector<float> total_elapsed(1); // to calculate total elapsed time of n_jobs.
 operators::batch::execute(f, n_jobs, total_elapsed.data());
 ```
 
