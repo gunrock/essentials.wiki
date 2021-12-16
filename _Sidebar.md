@@ -45,7 +45,7 @@
 - How to write parallel operators
 - How to add a new graph representation
 - How to add a new frontier representation
-- How to add multiple GPU support
+- [How to add multiple GPU support](https://github.com/gunrock/essentials/discussions/70)
 - [How to bind an application to python](https://github.com/bkj/python_essentials)
 - [How to use `thrust`/`cub`](https://docs.nvidia.com/cuda/thrust/index.html)
 
