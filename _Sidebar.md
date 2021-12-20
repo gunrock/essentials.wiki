@@ -19,7 +19,7 @@
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/essentials/wiki/@bkj-Essentials-Related-Repos) (needs review)
-- [Boolmap Frontier](https://github.com/gunrock/essentials/tree/boolmap) branch
+- [Boolmap Frontier](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/frontier/experimental/boolmap_frontier.hxx)
 - [Hypergraphs](https://github.com/owensgroup/hypergraphs) (private)
 
 ## Developers
