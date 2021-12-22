@@ -12,8 +12,8 @@
 - [[Gunrock Operators]]
 - [[Graph Algorithms]]
 - Getting Essentials
-  - [Essentials For Linux](https://github.com/gunrock/essentials/wiki/Essentials-For-Linux)
-  - [Essentials For Windows](https://github.com/gunrock/essentials/wiki/Essentials-For-Windows)
+  - [[Essentials For Linux]]
+  - [[Essentials For Windows]]
   - [Essentials For Max OSX](https://developer.nvidia.com/nvidia-cuda-toolkit-developer-tools-mac-hosts)
 
 
