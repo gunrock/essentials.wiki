@@ -37,7 +37,6 @@
 - [[Profiling]] with NVIDIA Nsight Systems and Compute
 - [[Unit testing with GoogleTests]]
 - [[Performance analysis]]
-- [[Continuous Integration (CI)]]
 
 ### Tutorials
 - [[How to write a new graph algorithm]]
