@@ -33,14 +33,14 @@
 - [[Git Workflow]]
 
 ### Debugging, Profiling and Testing
-- [[Debugging with `cuda-memcheck` and `cuda-gdb`]]
-- [[Profiling with NVIDIA Nsight Systems and Compute]]
+- [[Debugging]] with `cuda-memcheck` and `cuda-gdb`
+- [[Profiling]] with NVIDIA Nsight Systems and Compute
 - [[Unit testing with GoogleTests]]
 - [[Performance analysis]]
 - [[Continuous Integration (CI)]]
 
 ### Tutorials
-- [How to write a new graph algorithm](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm-(w---cmake))
+- [[How to write a new graph algorithm]]
 - [PageRank: PageRank: From `networkx` to `gunrock essentials`](https://github.com/gunrock/essentials/wiki/PageRank:-From-%60networkx%60-to-%60gunrock-essentials%60)
 - How to write parallel operators
 - How to add a new graph representation
