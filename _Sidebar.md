@@ -42,28 +42,28 @@
 ### Tutorials
 - [[How to write a new graph algorithm]]
 - [PageRank: PageRank: From `networkx` to `gunrock essentials`](https://github.com/gunrock/essentials/wiki/PageRank:-From-%60networkx%60-to-%60gunrock-essentials%60)
-- How to write parallel operators
-- How to add a new graph representation
-- How to add a new frontier representation
+- [[How to write parallel operators]]
+- [[How to add a new graph representation]]
+- [[How to add a new frontier representation]]
 - [How to add multiple GPU support](https://github.com/gunrock/essentials/discussions/70)
 - [How to bind an application to python](https://github.com/bkj/python_essentials)
 - [How to use `thrust`/`cub`](https://docs.nvidia.com/cuda/thrust/index.html)
 
 ### Design Choices
-- Graph Abstraction
-- Frontier Abstraction
-- Allocating Data for an Algorithm
+- [[Graph Abstraction]]
+- [[Frontier Abstraction]]
+- [[Allocating Data for an Algorithm]]
 
 ### Utilities and Tools
-- Visual Studio Code
-- Sparse-formats
-- Sparse matrices loaders
+- [[Visual Studio Code]]
+- [[Sparse-formats]]
+- [[Sparse matrices loaders]]
 
 ### Performance Optimizations
-- Load balancing
-- Frontier Re-sizing
-- Fused Kernels
-- Self-Manage Frontiers
+- [[Load balancing]]
+- [[Frontier Re-sizing]]
+- [[Fused Kernels]]
+- [[Self-Manage Frontiers]]
 
 ### Random, weird or fun things
 - [Writing sparse-matrix dense-vector multiplication using graphs](https://github.com/gunrock/essentials/discussions/71)
