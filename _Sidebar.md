@@ -8,9 +8,9 @@
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
 
 ## Getting Started
-- [Programming Model](https://github.com/gunrock/essentials/wiki/Programming-Model)
-- [Gunrock Operators](https://github.com/gunrock/essentials/wiki/Gunrock-Operators)
-- [Graph Algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms)
+- [[Programming Model]]
+- [[Gunrock Operators]]
+- [[Graph Algorithms]]
 - Getting Essentials
   - [Essentials For Linux](https://github.com/gunrock/essentials/wiki/Essentials-For-Linux)
   - [Essentials For Windows](https://github.com/gunrock/essentials/wiki/Essentials-For-Windows)
