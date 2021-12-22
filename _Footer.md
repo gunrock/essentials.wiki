@@ -1,1 +1,1 @@
-Gunrock © 2021 The Regents of the University of California.
+Essentials © 2021 The Regents of the University of California
