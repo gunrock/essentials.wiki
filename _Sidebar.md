@@ -1,7 +1,7 @@
 ## Essentials
-- [Overview](https://github.com/gunrock/essentials/wiki/Overview)
-- [Publications](https://github.com/gunrock/essentials/wiki/Publications)
-- [Presentations](https://github.com/gunrock/essentials/wiki/Presentations)
+- [[Overview]]
+- [[Publications]]
+- [[Presentations]]
 - [Copyright and License](https://github.com/gunrock/essentials/blob/master/LICENSE)
 - Developers and Contributors
   - [Essentials](https://github.com/gunrock/essentials/graphs/contributors)
