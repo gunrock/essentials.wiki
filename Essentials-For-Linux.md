@@ -31,19 +31,24 @@ mkdir build && cd build
 cmake [{-D <var>=<value>}...] ..
 ```
 
+- [🌟] Using `cmake` with a variable/option:
+```bash
+cmake -DESSENTIALS_BUILD_TESTS=ON ..
+```
+
 - You can now build all applications using:
 ```bash
 make
 ```
-- Or build a specific application using (`sssp` for example):
+- [🌟] Or build a specific application by specifying its name after `make`:
 ```bash
 make sssp
 ```
-- All examples are compiled in `bin` in your `build` directory, to run an example:
+- [🌟] All binaries are found in `bin` in your `build` directory, to run an application:
 ```bash
 ./bin/sssp ../datasets/chesapeake/chesapeake.mtx
 ```
-- Example output:
+- [🌟] Sample output:
 ```bash
 ./bin/sssp ../datasets/chesapeake/chesapeake.mtx
 Single Source = 0
@@ -53,3 +58,6 @@ GPU Elapsed Time : 2.20403 (ms)
 CPU Elapsed Time : 0.003 (ms)
 Number of errors : 0
 ```
+
+***
+[🌟] Example command usage.
