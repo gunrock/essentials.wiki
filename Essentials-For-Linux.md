@@ -5,8 +5,11 @@ This page covers the process of getting Essentials for Linux and how one may run
 - Supported GCC, G++ (also listed in Table 1. Native Linux Distribution Support).
 - [CUDA](https://developer.nvidia.com/cuda-toolkit) 11.2 or higher, the latest CUDA version is recommended.
 - [CMake](https://github.com/Kitware/CMake/) version 3.20.1 or higher.
-- [Thrust](https://github.com/NVIDIA/thrust), [CUB](https://github.com/NVIDIA/cub), [ModernGPU](https://github.com/moderngpu/moderngpu), and [CXXOpts](https://github.com/jarro2783/cxxopts) ([auto downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
-- (Optional) [NVBench](https://github.com/NVIDIA/nvbench) and [GoogleTest](https://github.com/google/googletest) (auto downloaded using cmake)
+- [Thrust](https://github.com/NVIDIA/thrust), [CUB](https://github.com/NVIDIA/cub), [ModernGPU](https://github.com/moderngpu/moderngpu), and [CXXOpts](https://github.com/jarro2783/cxxopts) ([automatically downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
+
+## Optional Dependencies
+- [GoogleTest](https://github.com/google/googletest) (automatically downloaded when using cmake with flag `-DESSENTIALS_BUILD_TESTS=ON`)
+- [NVBench](https://github.com/NVIDIA/nvbench) (automatically downloaded when using cmake with flag `-DESSENTIALS_BUILD_BENCHMARKS=ON`)
 
 ## Download
 
@@ -25,7 +28,7 @@ wget --no-check-certificate https://github.com/gunrock/essentials/archive/refs/h
 ```bash
 cd essentials
 mkdir build && cd build
-cmake .. 
+cmake [{-D <var>=<value>}...] ..
 ```
 
 - You can now build all applications using:
