@@ -3,9 +3,10 @@ This page covers the process of getting Essentials for Linux and how one may run
 ## Minimum Requirements
 - [NVIDIA CUDA Supported Linux Distros](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#system-requirements), our development is on Ubuntu 18.04 and 20.04.
 - Supported GCC, G++ (also listed in Table 1. Native Linux Distribution Support).
-- CUDA 11.2 or higher, the latest CUDA version is recommended.
-- CMake version 3.19 or higher.
-- Thrust, CUB, and ModernGPU ([downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
+- [CUDA](https://developer.nvidia.com/cuda-toolkit) 11.2 or higher, the latest CUDA version is recommended.
+- [CMake](https://github.com/Kitware/CMake/) version 3.20.1 or higher.
+- [Thrust](https://github.com/NVIDIA/thrust), [CUB](https://github.com/NVIDIA/cub), [ModernGPU](https://github.com/moderngpu/moderngpu), and [CXXOpts](https://github.com/jarro2783/cxxopts) ([auto downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
+- (Optional) [NVBench](https://github.com/NVIDIA/nvbench) (auto downloaded using cmake)
 
 ## Download
 
