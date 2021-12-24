@@ -20,6 +20,7 @@ git clone https://github.com/gunrock/essentials.git
 - Download ZIP
 ```bash
 wget --no-check-certificate https://github.com/gunrock/essentials/archive/refs/heads/master.zip
+unzip master.zip
 ```
 
 ## Building Essentials
