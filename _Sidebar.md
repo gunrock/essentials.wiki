@@ -35,7 +35,7 @@
 ### Debugging, Profiling and Testing
 - [[Debugging]] with `cuda-memcheck` and `cuda-gdb`
 - [[Profiling]] with NVIDIA Nsight Systems and Compute
-- [[Unit testing with GoogleTests]]
+- [[Unit testing with GoogleTest]]
 - [[Performance analysis]]
 
 ### Tutorials
