@@ -19,6 +19,7 @@ bin/sssp ../datasets/chesapeake/chesapeake.mtx
 
 ## Getting Started with Gunrock
 
+- [Gunrock's Documentation](https://github.com/gunrock/essentials/wiki)
 - [Gunrock's Overview](https://github.com/gunrock/essentials/wiki/Overview)
 - [Gunrock's programming model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Gunrock's documentation](https://github.com/gunrock/essentials/wiki)
