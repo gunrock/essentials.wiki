@@ -569,7 +569,11 @@ This is mostly boilerplate code (though be mindful about passing template parame
 template <typename graph_t>
 float run(graph_t& G,
           typename graph_t::vertex_type& single_source,  // Parameter
-          typename graph_t::weight_type* distances       // Output
+          typename graph_t::weight_type* distances,      // Output
+          // Context for application (eg, GPU + CUDA stream it will be executed on)
+          std::shared_ptr<cuda::multi_context_t> context =
+              std::shared_ptr<cuda::multi_context_t>(
+                  new cuda::multi_context_t(0))
 ) {
   using vertex_t = typename graph_t::vertex_type;
   using weight_t = typename graph_t::weight_type;
@@ -584,22 +588,18 @@ float run(graph_t& G,
 
   // <boilerplate> This code probably should be the same across all applications, 
   // unless maybe you're doing something like multi-gpu / concurrent function calls
-  
-  // Context for application (eg, GPU + CUDA stream it will be executed on)
-  auto multi_context =
-      std::shared_ptr<cuda::multi_context_t>(new cuda::multi_context_t(0));
 
   // instantiate `problem` and `enactor` templates.
   using problem_type = problem_t<graph_t, param_type, result_type>;
   using enactor_type = enactor_t<problem_type>;
 
   // initialize problem; call `init` and `reset` to prepare data structures
-  problem_type problem(G, param, result, multi_context);
+  problem_type problem(G, param, result, context);
   problem.init();
   problem.reset();
 
   // initialize enactor; call enactor, returning GPU elapsed time
-  enactor_type enactor(&problem, multi_context);
+  enactor_type enactor(&problem, context);
   return enactor.enact();
   // </boilerplate>
 }
