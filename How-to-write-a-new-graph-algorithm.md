@@ -444,11 +444,14 @@ This implies that we might need to implement three methods -- `prepare_frontier`
 // <boilerplate>
 template <typename problem_t>
 struct enactor_t : gunrock::enactor_t<problem_t> {
-  using gunrock::enactor_t<problem_t>::enactor_t;
+  enactor_t(problem_t* _problem,
+            std::shared_ptr<cuda::multi_context_t> _context)
+      : gunrock::enactor_t<problem_t>(_problem, _context) {}
 
   using vertex_t = typename problem_t::vertex_t;
-  using edge_t   = typename problem_t::edge_t;
+  using edge_t = typename problem_t::edge_t;
   using weight_t = typename problem_t::weight_t;
+  using frontier_t = typename enactor_t<problem_t>::frontier_t;
 // </boilerplate>
 ```
 
@@ -459,7 +462,7 @@ struct enactor_t : gunrock::enactor_t<problem_t> {
 ```c++
   // How to initialize the frontier at the beginning of the application.
   // In this case, we just need to add a single node
-  void prepare_frontier(frontier_t<vertex_t>* f, cuda::multi_context_t& context) override {
+  void prepare_frontier(frontier_t* f, cuda::multi_context_t& context) override {
     // get pointer to the problem
     auto P = this->get_problem();
     
