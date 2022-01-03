@@ -298,7 +298,7 @@ so that this script can see the implementation you'll be writing in the next ste
 
 This is the entirity of `examples/my_sssp.cu`.  As noted above, this won't compile, because `gunrock/algorithms/my_sssp.hxx` doesn't exist yet ... so let's move on to implementing that.
 
-For reference, tour entire `examples/my_sssp.cu` should look like the code [here](https://github.com/bkj/essentials_guides/blob/main/0_getting_started/examples/my_sssp/my_sssp.cu).
+For reference, your entire `examples/my_sssp.cu` should look similar to the code [here](https://github.com/bkj/essentials_guides/blob/main/0_getting_started/examples/my_sssp/my_sssp.cu).
 
 ## 4) Create `include/gunrock/algorithms/my_sssp.hxx`
 
@@ -604,7 +604,7 @@ float run(graph_t& G,
 
 And now you're done! 
 
-Your entire `include/gunrock/algorithms/my_sssp.hxx` file should look like the code [here](https://github.com/gunrock/essentials/blob/master/include/gunrock/algorithms/sssp.hxx).  (Note the `#pragma once` and `namespace`'s at the top.)
+Your entire `include/gunrock/algorithms/my_sssp.hxx` file should look similar the code [here](https://github.com/gunrock/essentials/blob/master/include/gunrock/algorithms/sssp.hxx).  (Note the `#pragma once` and `namespace`'s at the top, do not just copy paste the entire file as the enactor struct is slightly different.)
 
 ## Run!
 
@@ -628,5 +628,5 @@ which should print something like
 G.get_number_of_vertices() : 39
 G.get_number_of_edges()    : 340
 GPU Distances (output) = 0 2 2 2 2 2 1 1 2 2 1 1 1 2 2 2 2 2 2 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 
-GPU Elapsed Time : 2.28979 (ms)
+GPU Elapsed Time : 0.28192 (ms)
 ```
