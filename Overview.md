@@ -9,6 +9,8 @@ Gunrock is a stable, powerful, and forward-looking substrate for GPU-based graph
 
 + **Graph Analytics Library Developers:** Gunrock can potentially serve as a back end for higher-level abstractions (e.g., DSLs for graph analytics, such as [GraphIt](https://graphit-lang.org/) or a front end for lower-level abstractions (e.g., Gunrock's frontier model could potentially target a [GraphBLAS](http://graphblas.org/) back end).
 
+![Program Stack](https://i.imgur.com/LznQ5i4.png)
+
 ## Why use _Gunrock_?
 -   **Gunrock has the best performance of any programmable GPU+graph library.** Gunrock primitives are an order of magnitude faster than (CPU-based) Boost, outperform any other programmable GPU-based system, and are comparable in performance to hardwired GPU graph primitive implementations. When compared to [Ligra](https://github.com/jshun/ligra), a best-of-breed CPU system, Gunrock currently matches or exceeds Ligra's 2-CPU performance with only one GPU.
 
