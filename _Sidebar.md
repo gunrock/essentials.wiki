@@ -69,7 +69,7 @@
 - [Variadic Inheritance](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 - [Polymorphic-Virtual (Diamond) Inheritance](https://gist.github.com/neoblizz/a61709e78a51ab7be622298f5f6fa5b4)
 - [Need for custom copy constructor](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2)
-- [CUDA-enabled `std::shared_ptr`](https://github.com/gunrock/essentials/blob/master/unittests/shared_ptr/test_shared_ptr.cu)
+- [CUDA-enabled `std::shared_ptr`](https://github.com/gunrock/essentials/blob/master/examples/experiments/shared_ptr.cu)
 
 ## Continuous integration (CI)
 - [Ubuntu`-latest`](https://github.com/gunrock/essentials/actions/workflows/ubuntu.yml)
