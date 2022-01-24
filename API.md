@@ -139,6 +139,35 @@ operators::batch::execute(f, n_jobs, total_elapsed.data());
 ```
 
 ## Frontier
-Frontier is a data structure that represents the active working set in a graph algorithm. A frontier could represent a subset of a graph (such as a single source node from which an algorithm begins processing) or an entire graph. Like the `graph_t` representation, our frontier abstraction allows the frontier to be represented with many different underlying data structures (such as a vector/sparse-frontier, boolmap, bitmap, etc.) Although not all of these representations might be implemented yet, the abstraction allows for easy integration with simple C++ inheritance.
+Frontier is a data structure that represents the active working set in a graph algorithm. A frontier could represent a subset of a graph (such as a single source node from which an algorithm begins processing) or an entire graph. Like the `graph_t` representation, our frontier abstraction allows the frontier to be viewed as many different underlying data structures (such as a vector/sparse-frontier, boolmap, bitmap, etc.) Although not all of these representations might be implemented yet, the abstraction allows for easy integration with simple C++ inheritance.
 
-### Instantiating the frontier
+### Instantiating a frontier
+Created on the host, but a frontier can be passed into a kernel (`__global__`) function and many of its APIs prefixed with `__device__` can be used within a kernel.
+```cpp
+using vertex_t = int;
+using edge_t = int;
+
+frontier::frontier_t<
+  vertex_t,                                    // vertex type
+  edge_t,                                      // edge type
+  frontier::frontier_kind_t::vertex_frontier,  // type of the frontier (vertex or edge frontier)
+  frontier::frontier_view_t::vector            // underlying frontier data structure
+> my_frontier;
+```
+
+### Using a frontier
+APIs are available in [`gunrock/framework/frontier`](https://github.com/gunrock/essentials/tree/master/include/gunrock/framework/frontier). We'll go through some common use cases:
+```cpp
+// get the number of elements in a frontier, for some underlying
+// views, this may require a stream.
+std::size_t n = my_frontier.get_number_of_elements();
+
+// check if the frontier is empty.
+bool empty = my_frontier.is_empty();
+```
+
+Inside a CUDA kernel or a `__device__` lambda function, one might want to use the frontier to set or get an element:
+```cpp
+my_frontier.get_element_at(0); // get the element at 0th position
+my_frontier.set_element_at(my_vertex, 0); // set 0th position to my_vertex
+```
