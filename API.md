@@ -171,3 +171,6 @@ Inside a CUDA kernel or a `__device__` lambda function, one might want to use th
 my_frontier.get_element_at(0); // get the element at 0th position
 my_frontier.set_element_at(my_vertex, 0); // set 0th position to my_vertex
 ```
+
+### Resizing a frontier
+When represented as a vector frontier, [resizing](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/frontier/vector_frontier.hxx#L212) a frontier could be a challenging task. For example, when advancing an input frontier, the output frontier may become really large, and you'd want it to be sized appropriately to handle all the neighboring vertices of the input frontier. However, resizing requires reallocating memory and moving the data over and is often an expensive task. Therefore, in gunrock, we utilize a `frontier_resizing_factor` property, which simply means when resizing to a certain size, multiply that size with the `frontier_resizing_factor` and allocate more memory than needed: `size * frontier_resizing_factor` (real capacity allocated). This is done to avoid reallocation as much as possible.
