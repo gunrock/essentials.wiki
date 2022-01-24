@@ -139,4 +139,6 @@ operators::batch::execute(f, n_jobs, total_elapsed.data());
 ```
 
 ## Frontier
-...
+Frontier is a data structure that represents the active working set in a graph algorithm. A frontier could represent a subset of a graph (such as a single source node from which an algorithm begins processing) or an entire graph. Like the `graph_t` representation, our frontier abstraction allows the frontier to be represented with many different underlying data structures (such as a vector/sparse-frontier, boolmap, bitmap, etc.) Although not all of these representations might be implemented yet, the abstraction allows for easy integration with simple C++ inheritance.
+
+### Instantiating the frontier
