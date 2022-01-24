@@ -75,12 +75,6 @@ graph::build_degree_histogram(G, histogram.data().get());
 
 See a more complete example of using graph APIs in [test_graph.cu](https://github.com/gunrock/essentials/blob/master/unittests/graph/test_graph.cu) unit test.
 
-## Problem
-...
-
-## Enactor
-...
-
 ## Operator
 [As described briefly](https://github.com/gunrock/essentials/wiki/Programming-Model), operators in Essentials are parallel primitives that perform operations on frontiers or graphs. We offer a range of operators, which are all found under `include/gunrock/framework/operators/`. All of these operators, their [configurations](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/operators/configs.hxx), and related APIs are accessible using the following include and namespace:
 
@@ -174,3 +168,6 @@ my_frontier.set_element_at(my_vertex, 0); // set 0th position to my_vertex
 
 ### Resizing a frontier
 When represented as a vector frontier, [resizing](https://github.com/gunrock/essentials/blob/master/include/gunrock/framework/frontier/vector_frontier.hxx#L212) a frontier could be a challenging task. For example, when advancing an input frontier, the output frontier may become really large, and you'd want it to be sized appropriately to handle all the neighboring vertices of the input frontier. However, resizing requires reallocating memory and moving the data over and is often an expensive task. Therefore, in gunrock, we utilize a `frontier_resizing_factor` property, which simply means when resizing to a certain size, multiply that size with the `frontier_resizing_factor` and allocate more memory than needed: `size * frontier_resizing_factor` (real capacity allocated). This is done to avoid reallocation as much as possible.
+
+## Problem and Enactor
+[How to write a new graph algorithm](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm) provides a good introduction to the useful APIs for `problem_t` and `enactor_t`. The simplest explanation of the two is: `problem_t` is used to set up all of your data and `enactor_t` is used to implement your algorithm (and use the data set in `problem_t`). Two things to clarify: 1) the reason why these structs exist is to provide a clean way to hide a lot of gunrock's execution details, and maybe in the future add required multi-GPUs pathways without needing to change the algorithm at the user level, and 2) from an application/algorithm's perspective, the user simply needs to inherit gunrock's `enactor_t` and `problem_t` and start taking advantage of it.
