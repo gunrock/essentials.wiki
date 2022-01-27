@@ -24,7 +24,7 @@
 
 ## Developers
 - [[Modern CPP Features]]
-- Programming Interface ([[API]])
+- Programming Interface Examples ([[API]])
   - [`gunrock::graph_t`](https://github.com/gunrock/essentials/wiki/API#graph)
   - [`gunrock::operators::`](https://github.com/gunrock/essentials/wiki/API#operator)
   - [`gunrock::frontier_t`](https://github.com/gunrock/essentials/wiki/API#frontier)
