@@ -225,7 +225,7 @@ make my_sssp -j12
 If compilation completes without errors, you can test your program:
 ```
 cd $PROJECT_ROOT/build
-./bin/my_sssp ../datasets/chesapeake.mtx
+./bin/my_sssp ../datasets/chesapeake/chesapeake.mtx
 ```
 which should print:
 ```
