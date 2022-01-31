@@ -504,7 +504,7 @@ The `loop` method contains the core computational logic of your application:
       weight_t new_dist = distances[source] + weight;
       
       // Store min(distances[neighbor], new_dist) in distances[neighbor]
-      weight_t old_dist = math::atomic::min(distances + neighbor, distance_to_neighbor);
+      weight_t old_dist = math::atomic::min(distances + neighbor, new_dist);
 
       // If the new distance is better than the previously known best_distance, add `neighbor` to 
       // the frontier
@@ -514,9 +514,10 @@ The `loop` method contains the core computational logic of your application:
     // Execute advance operator
     // More documentation on these flags is available in:
     // include/gunrock/framework/operators/advance/advance.hxx
-    operators::advance::execute<operators::advance_type_t::vertex_to_vertex,
+    operators::advance::execute<operators::load_balance_t::block_mapped,
                                 operators::advance_direction_t::forward,
-                                operators::load_balance_t::block_mapped>(
+                                operators::advance_io_type_t::vertices,
+                                operators::advance_io_type_t::vertices>(
         G, E, shortest_path, context);
     
     
@@ -551,7 +552,7 @@ The following code is not necessary for single-source shortest paths, because it
  
 ```c++
   virtual bool is_converged(cuda::multi_context_t& context) {
-    return active_frontier->is_empty();
+    return this->active_frontier->is_empty();
   }
 };
 ```
