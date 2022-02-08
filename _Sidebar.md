@@ -54,7 +54,7 @@
 - [[Allocating Data for an Algorithm]]
 
 ### Utilities and Tools
-- [[Visual Studio Code]]
+- [Visual Studio Code](https://developer.nvidia.com/nsight-visual-studio-code-edition)
 - [[Sparse-formats]]
 - [[Sparse matrices loaders]]
 
