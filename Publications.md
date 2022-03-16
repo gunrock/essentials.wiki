@@ -1,3 +1,5 @@
+Muhammad Osama, Serban D. Porumbescu, and John D. Owens. Essentials of Parallel Graph Analytics. In Proceedings of the 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW '22, May 2022. [DOI | http]
+
 Muhammad A. Awad, Saman Ashkiani, Serban D. Porumbescu, and John D. Owens. **Dynamic Graphs on the GPU**. In Proceedings of the 34th IEEE International Parallel and Distributed Processing Symposium, IPDPS 2020, pages 739&ndash;748, May 2020.
 [[DOI](http://dx.doi.org/10.1109/IPDPS47924.2020.00081) |
 [http](https://escholarship.org/uc/item/48j4k7np)]
