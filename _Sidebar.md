@@ -1,4 +1,4 @@
-## Essentials
+## [Essentials](https://github.com/gunrock/essentials/wiki)
 - [[Overview]]
 - [[Publications]]
 - [[Presentations]]
