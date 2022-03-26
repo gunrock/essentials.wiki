@@ -19,7 +19,7 @@ The "File" column in the table below shows, which within these applications' imp
 | Louvain Modularity                              | louvain   | v1.x.x     | 🌟         |
 | Label Propagation                               | lp        | v0.5.x     |            |
 | MaxFlow                                         | mf        | v1.x.x     |            |
-| Minimum Spanning Tree                           | mst       | v0.5.x     | 🌟         |
+| Minimum Spanning Tree                           | mst       | v0.5.x     | v0.0.1     |
 | PageRank                                        | pr        | v1.x.x     | v0.0.1     |
 | Local Graph Clustering                          | pr_nibble | v1.x.x     | v0.0.1     |
 | Graph Projections                               | proj      | v1.x.x     |            |
