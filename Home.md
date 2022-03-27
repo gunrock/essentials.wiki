@@ -23,9 +23,7 @@ bin/sssp ../datasets/chesapeake/chesapeake.mtx
 - [Gunrock's overview](https://github.com/gunrock/essentials/wiki/Overview)
 - [Gunrock's programming model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Publications](https://github.com/gunrock/essentials/wiki/Publications) and [presentations](https://github.com/gunrock/essentials/wiki/Presentations)
-- [Essentials](https://github.com/gunrock/essentials) versus [Gunrock](https://github.com/gunrock/gunrock)[^2]
-
-[^2]: Essentials is the future of Gunrock. The idea is to take the lessons learned from Gunrock to a new design, which simplifies the effort it takes to **(1)** implement graph algorithms, **(2)** add internal optimizations, **(3)** conduct future research. One example is Gunrock's SSSP, implemented in 4-5 files with 1000s of lines of code versus in essentials, it is a single file with less than 200 lines of code. Our end goal with essentials is possibly releasing it as a `v2.0.0` for Gunrock.
+- [Essentials](https://github.com/gunrock/essentials) versus [Gunrock](https://github.com/gunrock/gunrock)[<sup>[2]</sup>](#1)
 
 ## How to Cite Gunrock
 Thank you for citing our work.
@@ -56,14 +54,7 @@ Thank you for citing our work.
 
 Gunrock is copyright The Regents of the University of California. The library, examples, and all source code are released under [Apache 2.0](https://github.com/gunrock/essentials/blob/master/LICENSE).
 
-<section data-footnotes="" class="footnotes"><h2 id="footnote-label" class="sr-only">Footnotes</h2>
-<ol dir="auto">
-<a class="anchor" id="1">
-<li id="user-content-fn-1-b07ec0d945c9eb767896d51e061036bd">
-Preferred <strong>CUDA v11.5.1 or higher</strong> due to support for stream ordered memory allocators (e.g. <code>cudaFreeAsync()</code>).
-</li></a>
-<li id="user-content-fn-2-b07ec0d945c9eb767896d51e061036bd">
-<p dir="auto">Essentials is the future of Gunrock. The idea is to take the lessons learned from Gunrock to a new design, which simplifies the effort it takes to <strong>(1)</strong> implement graph algorithms, <strong>(2)</strong> add internal optimizations, <strong>(3)</strong> conduct future research. One example is Gunrock's SSSP, implemented in 4-5 files with 1000s of lines of code versus in essentials, it is a single file with less than 200 lines of code. Our end goal with essentials is possibly releasing it as a <code>v2.0.0</code> for Gunrock. <a href="#user-content-fnref-2-b07ec0d945c9eb767896d51e061036bd" data-footnote-backref="" aria-label="Back to content"><g-emoji class="g-emoji" alias="leftwards_arrow_with_hook" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">↩</g-emoji></a></p>
-</li>
-</ol>
-</section>
+<a class="anchor" id="1"></a>
+## Footnotes
+1. Preferred **CUDA v11.5.1 or higher** due to support for stream ordered memory allocators (e.g. `cudaFreeAsync()`).
+2. Essentials is the future of Gunrock. The idea is to take the lessons learned from Gunrock to a new design, which simplifies the effort it takes to **(1)** implement graph algorithms, **(2)** add internal optimizations, **(3)** conduct future research. One example is Gunrock's SSSP, implemented in 4-5 files with 1000s of lines of code versus in essentials, it is a single file with less than 200 lines of code. Our end goal with essentials is possibly releasing it as a `v2.0.0` for Gunrock.
