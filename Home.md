@@ -56,17 +56,13 @@ Thank you for citing our work.
 
 Gunrock is copyright The Regents of the University of California. The library, examples, and all source code are released under [Apache 2.0](https://github.com/gunrock/essentials/blob/master/LICENSE).
 
-
-***
-<a class="anchor" id="1">1.</a> Preferred **CUDA v11.5.1 or higher** due to support for stream ordered memory allocators (e.g. `cudaFreeAsync()`). 
-
 <section data-footnotes="" class="footnotes"><h2 id="footnote-label" class="sr-only">Footnotes</h2>
 <ol dir="auto">
 <li id="user-content-fn-1-b07ec0d945c9eb767896d51e061036bd">
-<p dir="auto">Preferred <strong>CUDA v11.5.1 or higher</strong> due to support for stream ordered memory allocators (e.g. <code>cudaFreeAsync()</code>). <a href="#user-content-fnref-1-b07ec0d945c9eb767896d51e061036bd" data-footnote-backref="" class="data-footnote-backref" aria-label="Back to content"><g-emoji class="g-emoji" alias="leftwards_arrow_with_hook" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">↩</g-emoji></a></p>
+<p dir="auto">Preferred <strong>CUDA v11.5.1 or higher</strong> due to support for stream ordered memory allocators (e.g. <code>cudaFreeAsync()</code>). <a href="#user-content-fnref-1-b07ec0d945c9eb767896d51e061036bd" data-footnote-backref="" class="anchor" id="1" aria-label="Back to content"><g-emoji class="g-emoji" alias="leftwards_arrow_with_hook" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">↩</g-emoji></a></p>
 </li>
 <li id="user-content-fn-2-b07ec0d945c9eb767896d51e061036bd">
-<p dir="auto">Essentials is the future of Gunrock. The idea is to take the lessons learned from Gunrock to a new design, which simplifies the effort it takes to <strong>(1)</strong> implement graph algorithms, <strong>(2)</strong> add internal optimizations, <strong>(3)</strong> conduct future research. One example is Gunrock's SSSP, implemented in 4-5 files with 1000s of lines of code versus in essentials, it is a single file with less than 200 lines of code. Our end goal with essentials is possibly releasing it as a <code>v2.0.0</code> for Gunrock. <a href="#user-content-fnref-2-b07ec0d945c9eb767896d51e061036bd" data-footnote-backref="" class="data-footnote-backref" aria-label="Back to content"><g-emoji class="g-emoji" alias="leftwards_arrow_with_hook" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">↩</g-emoji></a></p>
+<p dir="auto">Essentials is the future of Gunrock. The idea is to take the lessons learned from Gunrock to a new design, which simplifies the effort it takes to <strong>(1)</strong> implement graph algorithms, <strong>(2)</strong> add internal optimizations, <strong>(3)</strong> conduct future research. One example is Gunrock's SSSP, implemented in 4-5 files with 1000s of lines of code versus in essentials, it is a single file with less than 200 lines of code. Our end goal with essentials is possibly releasing it as a <code>v2.0.0</code> for Gunrock. <a href="#user-content-fnref-2-b07ec0d945c9eb767896d51e061036bd" data-footnote-backref="" aria-label="Back to content"><g-emoji class="g-emoji" alias="leftwards_arrow_with_hook" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">↩</g-emoji></a></p>
 </li>
 </ol>
 </section>
