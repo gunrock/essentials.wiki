@@ -5,7 +5,7 @@
 
 ## Quick Start Guide
 
-Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[1]</sup>](#1) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
+Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[1]</sup>](#footnotes) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
 
 ```shell
 git clone https://github.com/gunrock/essentials.git
@@ -23,7 +23,7 @@ bin/sssp ../datasets/chesapeake/chesapeake.mtx
 - [Gunrock's overview](https://github.com/gunrock/essentials/wiki/Overview)
 - [Gunrock's programming model](https://github.com/gunrock/essentials/wiki/Programming-Model)
 - [Publications](https://github.com/gunrock/essentials/wiki/Publications) and [presentations](https://github.com/gunrock/essentials/wiki/Presentations)
-- [Essentials](https://github.com/gunrock/essentials) versus [Gunrock](https://github.com/gunrock/gunrock)[<sup>[2]</sup>](#1)
+- [Essentials](https://github.com/gunrock/essentials) versus [Gunrock](https://github.com/gunrock/gunrock)[<sup>[2]</sup>](#footnotes)
 
 ## How to Cite Gunrock
 Thank you for citing our work.
