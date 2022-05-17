@@ -104,3 +104,36 @@ Once the user has access to the atom, tile, and the processor id, they implement
   }
 }
 ```
+
+### Another example...
+
+```cpp
+template <typename index_t,
+          typename offset_t,
+          typename type_t>
+__global__ void spmv(const std::size_t rows,
+                     const std::size_t cols,
+                     const std::size_t nnz,
+                     const offset_t* offsets,
+                     const index_t* indices,
+                     const type_t* values,
+                     const type_t* x,
+                     type_t* y) {
+  /// Equivalent to:
+  /// row = blockIdx.x * blockDim.x + threadIdx.x; (init)
+  /// row < rows; (boundary condition)
+  /// row += gridDim.x * blockDim.x. (step)
+  for (auto row : config.tiles()) {
+    type_t sum = 0;
+
+    /// Equivalent to:
+    /// for (offset_t nz = offset; nz < end; ++nz)
+    for (auto nz : config.atoms(row)) {
+      sum += values[nz] * x[indices[nz]];
+    }
+
+    // Output
+    y[row] = sum;
+  }
+}
+```
