@@ -8,7 +8,7 @@ We provide two APIs for our library, one that focuses on a beginner-friendly app
 
 ## Beginner API: Load-balanced Transformations and Primitives
 
-Our Load-balanced execution API builds on the approach defined in `gunrock/essentials` where we identify key primitives used in computing sparse linear algebra, graph analytics, and other irregular computations alike. Load-balanced versions of these primitives are then implemented, such that the user gets access to the atom, tile, and processor id they are working on as the [C++ lambda](https://en.cppreference.com/w/cpp/language/lambda) signature.
+Our Load-balanced execution API builds on the approach defined in [`gunrock/essentials`](https://github.com/gunrock/essentials/wiki/API) where we identify key primitives used in computing sparse linear algebra, graph analytics, and other irregular computations alike. Load-balanced versions of these primitives are then implemented, such that the user gets access to the atom, tile, and processor id they are working on as the [C++ lambda](https://en.cppreference.com/w/cpp/language/lambda) signature.
 
 Users define their computation within the C++ lambda, which gets called by the load-balanced primitive for every instance of the work atom.
 
