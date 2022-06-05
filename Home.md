@@ -25,7 +25,7 @@ bin/sssp ../datasets/chesapeake/chesapeake.mtx
 - [Publications](https://github.com/gunrock/essentials/wiki/Publications) and [presentations](https://github.com/gunrock/essentials/wiki/Presentations)
 - [Essentials](https://github.com/gunrock/essentials) versus [Gunrock](https://github.com/gunrock/gunrock)[<sup>[2]</sup>](#footnotes)
 
-## How to Cite Gunrock
+## How to Cite Gunrock & Essentials
 Thank you for citing our work.
 
 ```tex
@@ -47,6 +47,21 @@ Thank you for citing our work.
   url =		 {http://escholarship.org/uc/item/9gj6r1dj},
   code =	 {https://github.com/gunrock/gunrock},
   ucdcite =	 {a115},
+}
+```
+
+```tex
+@InProceedings{Osama:2022:EOP,
+  author =	 {Muhammad Osama and Serban D. Porumbescu and John D. Owens},
+  title =	 {Essentials of Parallel Graph Analytics},
+  booktitle =	 {Proceedings of the Workshop on Graphs,
+                  Architectures, Programming, and Learning},
+  year =	 2022,
+  series =	 {GrAPL 2022},
+  month =	 may,
+  pages =	 {314--317},
+  doi =		 {10.1109/IPDPSW55747.2022.00061},
+  url =          {https://escholarship.org/uc/item/2p19z28q},
 }
 ```
 
