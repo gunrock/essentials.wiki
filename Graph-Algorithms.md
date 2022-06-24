@@ -31,7 +31,7 @@ The "File" column in the table below shows, which within these applications' imp
 | Scan Statistics                                 | ss        | v1.x.x     |            |
 | Sparse-Matrix Vector Multiplication             | spmv      |            | v0.0.1     |
 | Single Source Shortest Path                     | sssp      | v1.x.x     | v0.0.1     |
-| Triangle Counting                               | tc        | v1.x.x     | 🌟         |
+| Triangle Counting                               | tc        | v1.x.x     | v0.0.1     |
 | Top K                                           | topk      | v0.5.x     |            |
 | Vertex Nomination                               | vn        | v1.x.x     |            |
 | Who To Follow                                   | wtf       | v0.5.x     |            |
