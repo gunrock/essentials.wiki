@@ -15,6 +15,7 @@
   - [[Essentials For Linux]]
   - [[Essentials For Windows]]
   - [Essentials For Max OSX](https://developer.nvidia.com/nvidia-cuda-toolkit-developer-tools-mac-hosts)
+- [(GitHub Template) `essentials` project example](https://github.com/gunrock/applications)
 
 
 ## Experimentals
