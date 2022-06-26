@@ -44,7 +44,7 @@ Thank you for citing our work.
 ```
 
 ```bibtex
-@InProceedings{Osama:2022:EOP,
+@inproceedings{Osama:2022:EOP,
   author =	 {Muhammad Osama and Serban D. Porumbescu and John D. Owens},
   title =	 {Essentials of Parallel Graph Analytics},
   booktitle =	 {Proceedings of the Workshop on Graphs,
