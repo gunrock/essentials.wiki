@@ -18,7 +18,7 @@ make sssp # or for all algorithms, use: make -j$(nproc)
 bin/sssp ../datasets/chesapeake/chesapeake.mtx
 ```
 
-## Implementing Graph Algorithms
+## API: Implementing Graph Algorithms
 For a detailed explanation, please see the full [documentation](https://github.com/gunrock/essentials/wiki/How-to-write-a-new-graph-algorithm). The following example shows simple APIs using Gunrock's data-centric, bulk-synchronous programming model, we implement Breadth-First Search on GPUs. This example skips the setup phase of creating a `problem_t` and `enactor_t` struct and jumps straight into the actual algorithm.
 
 We first prepare our frontier with the initial source vertex to begin
